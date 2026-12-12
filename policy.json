@@ -1,0 +1,12 @@
+{
+  "_comment": "Aurelius spending policy. Amounts are in USD (USDC/USDT, 1:1). The agent refuses any payment that breaks these rules.",
+  "maxPerPaymentUsd": 1,
+  "dailyCapUsd": 5,
+  "allowedTokens": ["USDC", "USDT"],
+  "requireConfirmAboveUsd": 0.25,
+  "blockedAddresses": [],
+  "sellPrices": {
+    "pulse": "0.001",
+    "seal": "0.01"
+  }
+}
